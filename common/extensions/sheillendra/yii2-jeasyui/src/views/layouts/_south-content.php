@@ -1,0 +1,1 @@
+<div>Server Time : <span id="server-time"><?php echo date('Y-m-d H:i:s')?></span></div>
